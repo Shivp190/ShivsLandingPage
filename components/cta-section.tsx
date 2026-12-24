@@ -52,11 +52,11 @@ export function CTASection() {
         {/* CTA */}
         <div className="text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            Ready to Transform Your Data?
+            Hiring for a Data Role?
           </h2>
           <p className="text-muted-foreground text-lg max-w-xl mx-auto mb-8 leading-relaxed">
-            Let&apos;s discuss how I can help you unlock the full potential of your 
-            data and drive meaningful business outcomes.
+            I&apos;m looking for a data analyst, BI or data science position. Email me and I&apos;ll
+            send my resume.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button

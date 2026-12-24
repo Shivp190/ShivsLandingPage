@@ -79,6 +79,10 @@ export function HeroSection() {
               <span className="text-primary font-medium">Power BI</span>, and I came to data
               science from the business side with a degree in Management Information Systems.
             </p>
+            <p className="text-foreground text-lg leading-relaxed">
+              I&apos;m looking for my next role in data analysis, business intelligence or data
+              science.
+            </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
               <Button
@@ -86,7 +90,7 @@ export function HeroSection() {
                 className="bg-primary text-primary-foreground hover:bg-primary/90"
                 asChild
               >
-                <a href="#contact">Work With Me</a>
+                <a href="#contact">Contact Me</a>
               </Button>
               <Button
                 size="lg"
