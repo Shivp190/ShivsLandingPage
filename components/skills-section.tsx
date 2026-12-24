@@ -19,7 +19,7 @@ export function SkillsSection() {
   ]
 
   return (
-    <section id="skills" className="py-24 px-6 bg-card">
+    <section id="skills" className="py-24 px-6">
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-16">
           <p className="text-primary font-medium uppercase tracking-widest text-sm mb-4">

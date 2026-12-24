@@ -68,17 +68,16 @@ export function HeroSection() {
           {/* Right side - Value Proposition */}
           <div className="space-y-6">
             <p className="text-muted-foreground text-lg leading-relaxed">
-              As a Master&apos;s in Data Science student at the University of West Florida, 
-              I specialize in turning complex datasets into clear, actionable insights. 
-              My work at Health and Hope Clinic secured funding and improved patient 
-              throughput through data-driven decisions.
+              I&apos;m a Data &amp; BI Analyst and a data science master&apos;s student at the
+              University of West Florida. At work I handle the whole path, from raw clinic data
+              to the dashboards and statistics leadership uses.
             </p>
             <p className="text-muted-foreground text-lg leading-relaxed">
-              I combine technical expertise in <span className="text-primary font-medium">SQL</span>, {" "}
-              <span className="text-primary font-medium">Python</span>, {" "}
-              <span className="text-primary font-medium">R</span>, and {" "}
-              <span className="text-primary font-medium">Power BI</span> with a strong 
-              foundation in business intelligence from my MIS background.
+              I mostly work in <span className="text-primary font-medium">SQL</span>,{" "}
+              <span className="text-primary font-medium">Python</span>,{" "}
+              <span className="text-primary font-medium">R</span> and{" "}
+              <span className="text-primary font-medium">Power BI</span>, and I came to data
+              science from the business side with a degree in Management Information Systems.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
