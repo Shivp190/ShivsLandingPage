@@ -1,4 +1,4 @@
-import { Linkedin, Mail } from "lucide-react"
+import { Github, Linkedin, Mail } from "lucide-react"
 
 export function Footer() {
   return (
@@ -8,7 +8,7 @@ export function Footer() {
           <div className="text-center md:text-left">
             <p className="text-foreground font-semibold">Shiv Patel</p>
             <p className="text-muted-foreground text-sm">
-              Data Scientist | Pensacola, FL
+              Data &amp; BI Analyst | Pensacola, FL
             </p>
           </div>
 
@@ -19,6 +19,15 @@ export function Footer() {
             >
               <Mail className="w-4 h-4" />
               shivpatel0190@gmail.com
+            </a>
+            <a
+              href="https://github.com/Shivp190"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-primary transition-colors"
+            >
+              <Github className="w-5 h-5" />
+              <span className="sr-only">GitHub</span>
             </a>
             <a
               href="https://linkedin.com/in/shiv-patel-59b396298"

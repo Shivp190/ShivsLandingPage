@@ -21,7 +21,7 @@ export function PlanSection() {
       icon: <LineChart className="w-6 h-6" />,
       title: "Build & Visualize",
       description:
-        "Using SQL, Python, R, and PowerBI, I create dashboards and models that transform your data into clear, actionable insights.",
+        "Using SQL, Python, R, and Power BI, I create dashboards and models that transform your data into clear, actionable insights.",
     },
     {
       number: "04",

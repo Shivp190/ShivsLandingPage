@@ -19,7 +19,7 @@ export function GuideSection() {
               technical analysis and business strategy.
             </p>
             <p className="text-muted-foreground text-lg leading-relaxed">
-              My experience as a Data Scientist at Health and Hope Clinic taught me 
+              My experience as a Data &amp; BI Analyst at Health and Hope Clinic taught me 
               that the best insights are worthless if stakeholders can&apos;t understand 
               and act on them. I specialize in making data accessible and actionable.
             </p>
@@ -30,7 +30,7 @@ export function GuideSection() {
             <CredentialCard
               icon={<BookOpen className="w-6 h-6" />}
               title="Academic Excellence"
-              description="Dean's List Honor Roll with 3.83 MIS GPA. Bright Futures Full Ride Scholarship recipient."
+              description="3.9 GPA in the M.S. in Data Science (in progress). 3.83 GPA in the MIS program, Dean's List and Bright Futures Scholarship."
             />
             <CredentialCard
               icon={<Award className="w-6 h-6" />}

@@ -1,7 +1,7 @@
 "use client"
 
 import { Button } from "@/components/ui/button"
-import { ArrowDown, Linkedin, Mail } from "lucide-react"
+import { ArrowDown, Github, Linkedin, Mail } from "lucide-react"
 
 export function HeroSection() {
   return (
@@ -21,21 +21,31 @@ export function HeroSection() {
                 Shiv Patel
               </h1>
               <p className="text-xl md:text-2xl text-primary mt-2 font-medium">
-                Data Scientist
+                Data &amp; BI Analyst
               </p>
               <p className="text-muted-foreground mt-4 text-lg leading-relaxed">
-                Transforming raw data into decision-grade intelligence that drives business results.
+                I build reporting, data pipelines and analysis for a nonprofit free clinic.
               </p>
             </div>
 
             <nav className="flex flex-col gap-3">
               <NavLink href="#about" label="About" />
               <NavLink href="#skills" label="Skills" />
+              <NavLink href="#projects" label="Projects" />
               <NavLink href="#experience" label="Experience" />
               <NavLink href="#contact" label="Contact" />
             </nav>
 
             <div className="flex gap-4 pt-4">
+              <a
+                href="https://github.com/Shivp190"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-muted-foreground hover:text-primary transition-colors"
+              >
+                <Github className="w-6 h-6" />
+                <span className="sr-only">GitHub</span>
+              </a>
               <a
                 href="https://linkedin.com/in/shiv-patel-59b396298"
                 target="_blank"
@@ -67,7 +77,7 @@ export function HeroSection() {
               I combine technical expertise in <span className="text-primary font-medium">SQL</span>, {" "}
               <span className="text-primary font-medium">Python</span>, {" "}
               <span className="text-primary font-medium">R</span>, and {" "}
-              <span className="text-primary font-medium">PowerBI</span> with a strong 
+              <span className="text-primary font-medium">Power BI</span> with a strong 
               foundation in business intelligence from my MIS background.
             </p>
 
@@ -85,7 +95,7 @@ export function HeroSection() {
                 className="border-border hover:bg-secondary"
                 asChild
               >
-                <a href="#experience">View My Work</a>
+                <a href="#projects">View My Work</a>
               </Button>
             </div>
           </div>

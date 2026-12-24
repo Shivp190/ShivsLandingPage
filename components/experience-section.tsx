@@ -5,11 +5,11 @@ export function ExperienceSection() {
   const experiences = [
     {
       period: "Nov 2025 - Present",
-      role: "Data Scientist",
+      role: "Data & BI Analyst",
       company: "Health and Hope Clinic, Inc",
       description:
-        "Transformed raw clinical data into decision-grade intelligence that secured funding, improved patient throughput, and gave the Board a clear line of sight into operational health.",
-      skills: ["Python", "SQL", "Data Analysis", "PowerBI"],
+        "Built the clinic's Power BI reporting platform, SSIS and SQL Server pipelines, and statistical packages for grant reporting. That work secured funding and improved patient throughput, and three of the dashboards are used by upper management.",
+      skills: ["Power BI", "SQL Server", "SSIS", "Python", ".NET"],
       logo: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-Y8pVXOoCdAC6NNjo47mwC5oy5Ge26b.png",
     },
     {
@@ -17,7 +17,7 @@ export function ExperienceSection() {
       role: "Master's in Data Science",
       company: "University of West Florida",
       description:
-        "Pursuing advanced studies in data science, machine learning, and statistical modeling to deepen expertise in extracting insights from complex datasets.",
+        "In progress, expected December 2027. Analytics and Modeling track, 3.9 GPA.",
       skills: ["Machine Learning", "Statistics", "R", "Python"],
       logo: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-mA7rdl7pXkGR2lpmatw9ZoYaDJPWmy.png",
     },

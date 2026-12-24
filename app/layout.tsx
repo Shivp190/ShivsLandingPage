@@ -7,9 +7,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Shiv Patel | Data Scientist',
-  description: 'Transforming raw data into actionable insights. Data Scientist specializing in SQL, Python, R, and PowerBI.',
-  generator: 'v0.app',
+  title: 'Shiv Patel | Data & BI Analyst',
+  description: 'Data and BI analyst in Pensacola, FL. SQL, Python, R and Power BI for healthcare reporting, data pipelines and statistics.',
   icons: {
     icon: [
       {
