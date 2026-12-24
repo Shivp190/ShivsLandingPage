@@ -1,55 +1,10 @@
 import { Button } from "@/components/ui/button"
-import { ArrowRight, CheckCircle } from "lucide-react"
+import { ArrowRight } from "lucide-react"
 
 export function CTASection() {
-  const transformations = [
-    "From scattered spreadsheets to unified dashboards",
-    "From gut feelings to data-backed decisions",
-    "From missed opportunities to proactive insights",
-    "From complex reports to clear visualizations",
-  ]
-
   return (
-    <section id="contact" className="py-24 px-6">
+    <section id="contact" className="py-24 px-6 bg-card">
       <div className="max-w-4xl mx-auto">
-        {/* Success/Failure Stakes - StoryBrand element */}
-        <div className="grid md:grid-cols-2 gap-12 mb-16">
-          <div className="p-8 rounded-lg bg-card border border-border">
-            <h3 className="text-xl font-semibold text-foreground mb-4">
-              Without Data Expertise
-            </h3>
-            <ul className="space-y-3 text-muted-foreground">
-              <li className="flex items-start gap-3">
-                <span className="w-1.5 h-1.5 rounded-full bg-destructive mt-2 flex-shrink-0" />
-                <span>Decisions based on incomplete information</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="w-1.5 h-1.5 rounded-full bg-destructive mt-2 flex-shrink-0" />
-                <span>Competitors who leverage data will outpace you</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="w-1.5 h-1.5 rounded-full bg-destructive mt-2 flex-shrink-0" />
-                <span>Valuable insights remain hidden in raw data</span>
-              </li>
-            </ul>
-          </div>
-
-          <div className="p-8 rounded-lg bg-primary/10 border border-primary/30">
-            <h3 className="text-xl font-semibold text-foreground mb-4">
-              With Data-Driven Decisions
-            </h3>
-            <ul className="space-y-3 text-foreground">
-              {transformations.map((item, index) => (
-                <li key={index} className="flex items-start gap-3">
-                  <CheckCircle className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-
-        {/* CTA */}
         <div className="text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
             Hiring for a Data Role?
