@@ -22,7 +22,7 @@ const projects = [
 
 export function ProjectsSection() {
   return (
-    <section id="projects" className="py-24 px-6">
+    <section id="projects" className="py-24 px-6 bg-card">
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-16">
           <p className="text-primary font-medium uppercase tracking-widest text-sm mb-4">
@@ -37,7 +37,7 @@ export function ProjectsSection() {
           {projects.map((project) => (
             <article
               key={project.title}
-              className="flex flex-col p-6 md:p-8 rounded-lg bg-card border border-border"
+              className="flex flex-col p-6 md:p-8 rounded-lg bg-secondary/50 border border-border"
             >
               <h3 className="text-xl font-semibold text-foreground mb-3">{project.title}</h3>
               <p className="text-muted-foreground leading-relaxed mb-3">{project.summary}</p>

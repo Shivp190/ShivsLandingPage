@@ -33,7 +33,7 @@ export function PlanSection() {
   ]
 
   return (
-    <section className="py-24 px-6">
+    <section className="py-24 px-6 bg-card">
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-16">
           <p className="text-primary font-medium uppercase tracking-widest text-sm mb-4">
@@ -51,7 +51,7 @@ export function PlanSection() {
           {steps.map((step, index) => (
             <div
               key={step.number}
-              className="relative p-6 rounded-lg bg-card border border-border hover:border-primary/50 transition-colors group"
+              className="relative p-6 rounded-lg bg-secondary/50 border border-border hover:border-primary/50 transition-colors group"
             >
               {/* Connector line */}
               {index < steps.length - 1 && (

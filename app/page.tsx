@@ -1,6 +1,5 @@
 import { HeroSection } from "@/components/hero-section"
-import { ProblemSection } from "@/components/problem-section"
-import { GuideSection } from "@/components/guide-section"
+import { AboutSection } from "@/components/about-section"
 import { PlanSection } from "@/components/plan-section"
 import { SkillsSection } from "@/components/skills-section"
 import { ProjectsSection } from "@/components/projects-section"
@@ -12,8 +11,7 @@ export default function HomePage() {
   return (
     <main className="min-h-screen bg-background">
       <HeroSection />
-      <ProblemSection />
-      <GuideSection />
+      <AboutSection />
       <SkillsSection />
       <ProjectsSection />
       <ExperienceSection />
