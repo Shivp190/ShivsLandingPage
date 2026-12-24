@@ -13,5 +13,7 @@ pnpm dev
 
 Then open http://localhost:3000.
 
-Most of the content lives in `components/`: `projects-section.tsx` for projects,
-`experience-section.tsx` for work and education, and `skills-section.tsx` for skills.
+Project write-ups live in `lib/projects.ts`, and contact links in `lib/site.ts`. The other
+content is in `components/`: `experience-section.tsx`, `skills-section.tsx` and `about-section.tsx`.
+
+To show the resume buttons, add `public/Shiv_Patel_Resume.pdf` and rebuild.

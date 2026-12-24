@@ -1,12 +1,19 @@
 import type { Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
+import { Footer } from '@/components/footer'
+import { SiteHeader } from '@/components/site-header'
+import { site } from '@/lib/site'
 import './globals.css'
 
 const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
+  alternates: { canonical: '/' },
+  openGraph: { type: 'website', siteName: site.name, url: '/' },
+  twitter: { card: 'summary_large_image' },
   title: 'Shiv Patel | Data & BI Analyst',
   description: 'Data and BI analyst in Pensacola, FL. SQL, Python, R and Power BI for healthcare reporting, data pipelines and statistics.',
   icons: {
@@ -36,7 +43,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="font-sans antialiased">
+        <SiteHeader />
         {children}
+        <Footer />
         <Analytics />
       </body>
     </html>

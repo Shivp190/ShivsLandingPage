@@ -15,7 +15,7 @@
   --secondary: oklch(0.22 0.02 230);
   --secondary-foreground: oklch(0.85 0.01 200);
   --muted: oklch(0.2 0.02 230);
-  --muted-foreground: oklch(0.6 0.02 200);
+  --muted-foreground: oklch(0.72 0.02 200);
   --accent: oklch(0.7 0.15 175);
   --accent-foreground: oklch(0.13 0.02 230);
   --destructive: oklch(0.577 0.245 27.325);
@@ -51,7 +51,7 @@
   --secondary: oklch(0.22 0.02 230);
   --secondary-foreground: oklch(0.85 0.01 200);
   --muted: oklch(0.2 0.02 230);
-  --muted-foreground: oklch(0.6 0.02 200);
+  --muted-foreground: oklch(0.72 0.02 200);
   --accent: oklch(0.7 0.15 175);
   --accent-foreground: oklch(0.13 0.02 230);
   --destructive: oklch(0.396 0.141 25.723);
@@ -116,6 +116,11 @@
 }
 
 @layer base {
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
   * {
     @apply border-border outline-ring/50;
   }

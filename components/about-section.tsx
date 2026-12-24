@@ -2,13 +2,12 @@ import { BookOpen, FlaskConical, Users } from "lucide-react"
 
 export function AboutSection() {
   return (
-    <section id="about" className="py-24 px-6 bg-card">
+    <section id="about" className="scroll-mt-14 px-6 py-16 md:py-20">
       <div className="max-w-5xl mx-auto">
-        <div className="grid lg:grid-cols-2 gap-16 items-start">
+        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
           <div className="space-y-6">
-            <p className="text-primary font-medium uppercase tracking-widest text-sm">About me</p>
             <h2 className="text-3xl md:text-4xl font-bold text-foreground">
-              From messy data to a report people can trust
+              About
             </h2>
             <p className="text-muted-foreground text-lg leading-relaxed">
               When I started at Health and Hope Clinic, reporting was disorganized, and collecting

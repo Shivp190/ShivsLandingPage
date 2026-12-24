@@ -1,67 +1,42 @@
-import { Github } from "lucide-react"
+import Link from "next/link"
+import { ArrowRight } from "lucide-react"
 
-const projects = [
-  {
-    title: "Sales Analytics Platform",
-    summary:
-      "An end-to-end warehouse for a simulated retailer. Python loads messy sales files into PostgreSQL, dbt turns them into a tested star schema, and KPI tables feed the reporting.",
-    detail:
-      "Bad records are planted on purpose and logged, so the tests can prove that every one was caught.",
-    skills: ["Python", "PostgreSQL", "dbt", "Docker", "SQL"],
-    href: "https://github.com/Shivp190/sales-analytics-platform",
-  },
-  {
-    title: "Salivary pH and Life Satisfaction",
-    summary:
-      "Analysis code for a research paper under review. It tests whether salivary pH and life satisfaction are related after accounting for sleep and stress.",
-    detail: "Co-author and lead data analyst. Participant data is kept private.",
-    skills: ["Python", "Statistics", "SciPy", "Research"],
-    href: "https://github.com/Shivp190/SalivaStudyPublication",
-  },
-]
+import { SectionHeading } from "@/components/section-heading"
+import { SkillTags } from "@/components/skill-tags"
+import { projects } from "@/lib/projects"
 
 export function ProjectsSection() {
   return (
-    <section id="projects" className="py-24 px-6 bg-card">
+    <section id="projects" className="scroll-mt-14 bg-card px-6 py-16 md:py-20">
       <div className="max-w-5xl mx-auto">
-        <div className="text-center mb-16">
-          <p className="text-primary font-medium uppercase tracking-widest text-sm mb-4">
-            Projects
-          </p>
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            Work You Can Open and Read
-          </h2>
-        </div>
-
-        <div className="grid md:grid-cols-2 gap-6">
-          {projects.map((project) => (
+        <SectionHeading
+          title="Projects"
+          intro="Each one covers the problem, what I decided and why, and what it can't tell you."
+        />
+        <div className="grid gap-6 md:grid-cols-2">
+          {projects.map((project, index) => (
             <article
-              key={project.title}
-              className="flex flex-col p-6 md:p-8 rounded-lg bg-secondary/50 border border-border"
+              key={project.slug}
+              className={`relative flex flex-col rounded-lg border border-border bg-secondary/50 p-6 md:p-8 transition-colors hover:border-primary/50 ${
+                index === 0 ? "md:col-span-2" : ""
+              }`}
             >
-              <h3 className="text-xl font-semibold text-foreground mb-3">{project.title}</h3>
-              <p className="text-muted-foreground leading-relaxed mb-3">{project.summary}</p>
-              <p className="text-muted-foreground leading-relaxed mb-6">{project.detail}</p>
-              <ul className="flex flex-wrap gap-2 mb-6">
-                {project.skills.map((skill) => (
-                  <li
-                    key={skill}
-                    className="px-3 py-1 text-xs font-medium bg-primary/10 text-primary rounded-full"
-                  >
-                    {skill}
-                  </li>
-                ))}
-              </ul>
-              <a
-                href={project.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-auto inline-flex items-center gap-2 text-primary font-medium hover:underline"
+              <p className="mb-2 text-sm text-muted-foreground">{project.kind}</p>
+              <h3 className="mb-3 text-xl font-semibold text-foreground">{project.title}</h3>
+              <p className="mb-5 max-w-3xl leading-relaxed text-muted-foreground">
+                {project.summary}
+              </p>
+              <div className="mb-6">
+                <SkillTags skills={project.skills} />
+              </div>
+              <Link
+                href={`/projects/${project.slug}`}
+                className="mt-auto inline-flex items-center gap-2 font-medium text-primary hover:underline after:absolute after:inset-0"
               >
-                <Github className="w-4 h-4" aria-hidden="true" />
-                View code
+                Read the write-up
                 <span className="sr-only">for {project.title}</span>
-              </a>
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </Link>
             </article>
           ))}
         </div>

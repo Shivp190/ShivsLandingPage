@@ -1,5 +1,7 @@
-import { ArrowUpRight } from "lucide-react"
 import Image from "next/image"
+
+import { SectionHeading } from "@/components/section-heading"
+import { SkillTags } from "@/components/skill-tags"
 
 export function ExperienceSection() {
   const experiences = [
@@ -8,7 +10,7 @@ export function ExperienceSection() {
       role: "Data & BI Analyst",
       company: "Health and Hope Clinic, Inc",
       description:
-        "Built the clinic's Power BI reporting platform, SSIS and SQL Server pipelines, and statistical packages for grant reporting. That work secured funding and improved patient throughput, and three of the dashboards are used by upper management.",
+        "Built the clinic's Power BI reporting platform, SSIS and SQL Server pipelines, and statistical packages for grant reporting. That work has helped secure funding and improve patient throughput, and three of the dashboards are used by upper management.",
       skills: ["Power BI", "SQL Server", "SSIS", "Python", ".NET"],
       logo: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-Y8pVXOoCdAC6NNjo47mwC5oy5Ge26b.png",
     },
@@ -33,25 +35,15 @@ export function ExperienceSection() {
   ]
 
   return (
-    <section id="experience" className="py-24 px-6">
+    <section id="experience" className="scroll-mt-14 px-6 py-16 md:py-20">
       <div className="max-w-5xl mx-auto">
-        <div className="text-center mb-16">
-          <p className="text-primary font-medium uppercase tracking-widest text-sm mb-4">
-            Background
-          </p>
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            Experience & Education
-          </h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto leading-relaxed">
-            A foundation of academic excellence combined with real-world impact.
-          </p>
-        </div>
+        <SectionHeading title="Experience and education" />
 
-        <div className="space-y-8">
+        <div className="space-y-6">
           {experiences.map((exp, index) => (
             <div
               key={index}
-              className="group p-6 md:p-8 rounded-lg bg-secondary/30 border border-border hover:border-primary/50 transition-colors"
+              className="p-6 md:p-8 rounded-lg bg-secondary/30 border border-border"
             >
               <div className="grid md:grid-cols-4 gap-4 md:gap-8">
                 <div className="text-muted-foreground text-sm">
@@ -78,21 +70,11 @@ export function ExperienceSection() {
                         <p className="text-primary">{exp.company}</p>
                       </div>
                     </div>
-                    <ArrowUpRight className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors flex-shrink-0" />
                   </div>
                   <p className="text-muted-foreground leading-relaxed mb-4">
                     {exp.description}
                   </p>
-                  <div className="flex flex-wrap gap-2">
-                    {exp.skills.map((skill) => (
-                      <span
-                        key={skill}
-                        className="px-3 py-1 text-xs font-medium bg-primary/10 text-primary rounded-full"
-                      >
-                        {skill}
-                      </span>
-                    ))}
-                  </div>
+                  <SkillTags skills={exp.skills} />
                 </div>
               </div>
             </div>
