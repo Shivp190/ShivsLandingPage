@@ -21,9 +21,9 @@ export function AboutSection() {
               throughput.
             </p>
             <p className="text-muted-foreground text-lg leading-relaxed">
-              I&apos;m also part of the team that turned a 13-form paper intake packet into an app.
-              My part was the patient record integration, the database behind it and the finished
-              PDFs.
+              I&apos;m also part of the team building an app to replace the clinic&apos;s 13-form
+              paper intake packet. It&apos;s still in development. My part is the patient record
+              integration, the database behind it and the finished PDFs.
             </p>
           </div>
 
